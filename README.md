@@ -23,11 +23,11 @@ Web App PHP developper, Symfony enthousiast always learning & discovering !
 <!--START_SECTION:waka-->
 
 ```txt
-PHP                                   ████████░░░░░░░░░░░░░░░░░   32.08 %
-Markdown                              █████░░░░░░░░░░░░░░░░░░░░   19.72 %
-Twig                                  ██▓░░░░░░░░░░░░░░░░░░░░░░   11.07 %
-JavaScript                            █▒░░░░░░░░░░░░░░░░░░░░░░░   05.91 %
-Gherkin                               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.60 %
+PHP                                   ████████▓░░░░░░░░░░░░░░░░   35.04 %
+Markdown                              ████▒░░░░░░░░░░░░░░░░░░░░   17.09 %
+Twig                                  ██▓░░░░░░░░░░░░░░░░░░░░░░   10.60 %
+Gherkin                               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.94 %
+JavaScript                            █▒░░░░░░░░░░░░░░░░░░░░░░░   05.97 %
 ```
 
 <!--END_SECTION:waka-->
